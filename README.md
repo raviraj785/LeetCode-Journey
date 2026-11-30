@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/raviraj785/LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/raviraj785/LeetCode-Journey/tree/master/0443-string-compression) |
 | [0720-longest-word-in-dictionary](https://github.com/raviraj785/LeetCode-Journey/tree/master/0720-longest-word-in-dictionary) |
+| [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
 ## Math
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1235-maximum-profit-in-job-scheduling](https://github.com/raviraj785/LeetCode-Journey/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1552-magnetic-force-between-two-balls](https://github.com/raviraj785/LeetCode-Journey/tree/master/1552-magnetic-force-between-two-balls) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
 | [2596-check-knight-tour-configuration](https://github.com/raviraj785/LeetCode-Journey/tree/master/2596-check-knight-tour-configuration) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/raviraj785/LeetCode-Journey/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 ## Sorting
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/raviraj785/LeetCode-Journey/tree/master/1603-design-parking-system) |
+| [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
 ## Linked List
 |  |
 | ------- |
@@ -392,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/raviraj785/LeetCode-Journey/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0208-implement-trie-prefix-tree) |
 | [0720-longest-word-in-dictionary](https://github.com/raviraj785/LeetCode-Journey/tree/master/0720-longest-word-in-dictionary) |
+| [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
 ## Memoization
 |  |
 | ------- |
