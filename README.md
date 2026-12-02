@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/raviraj785/LeetCode-Journey/tree/master/0443-string-compression) |
 | [0720-longest-word-in-dictionary](https://github.com/raviraj785/LeetCode-Journey/tree/master/0720-longest-word-in-dictionary) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Math
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
 | [2596-check-knight-tour-configuration](https://github.com/raviraj785/LeetCode-Journey/tree/master/2596-check-knight-tour-configuration) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/raviraj785/LeetCode-Journey/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 ## Sorting
 |  |
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0212-word-search-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/raviraj785/LeetCode-Journey/tree/master/0720-longest-word-in-dictionary) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 ## Memoization
 |  |
 | ------- |
@@ -413,4 +416,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/raviraj785/LeetCode-Journey/tree/master/0139-word-break) |
+## Rolling Hash
+|  |
+| ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+## String Matching
+|  |
+| ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+## Hash Function
+|  |
+| ------- |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 <!---LeetCode Topics End-->
