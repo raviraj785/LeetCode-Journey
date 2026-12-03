@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0720-longest-word-in-dictionary](https://github.com/raviraj785/LeetCode-Journey/tree/master/0720-longest-word-in-dictionary) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/raviraj785/LeetCode-Journey/tree/master/0877-stone-game) |
+| [1046-last-stone-weight](https://github.com/raviraj785/LeetCode-Journey/tree/master/1046-last-stone-weight) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/raviraj785/LeetCode-Journey/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1552-magnetic-force-between-two-balls](https://github.com/raviraj785/LeetCode-Journey/tree/master/1552-magnetic-force-between-two-balls) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
+| [1046-last-stone-weight](https://github.com/raviraj785/LeetCode-Journey/tree/master/1046-last-stone-weight) |
 ## Monotonic Queue
 |  |
 | ------- |
