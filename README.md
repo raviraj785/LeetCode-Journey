@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0410-split-array-largest-sum) |
+| [0506-relative-ranks](https://github.com/raviraj785/LeetCode-Journey/tree/master/0506-relative-ranks) |
 | [0704-binary-search](https://github.com/raviraj785/LeetCode-Journey/tree/master/0704-binary-search) |
 | [0720-longest-word-in-dictionary](https://github.com/raviraj785/LeetCode-Journey/tree/master/0720-longest-word-in-dictionary) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/raviraj785/LeetCode-Journey/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/raviraj785/LeetCode-Journey/tree/master/0242-valid-anagram) |
+| [0506-relative-ranks](https://github.com/raviraj785/LeetCode-Journey/tree/master/0506-relative-ranks) |
 | [0720-longest-word-in-dictionary](https://github.com/raviraj785/LeetCode-Journey/tree/master/0720-longest-word-in-dictionary) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/raviraj785/LeetCode-Journey/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/raviraj785/LeetCode-Journey/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
+| [0506-relative-ranks](https://github.com/raviraj785/LeetCode-Journey/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/raviraj785/LeetCode-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/raviraj785/LeetCode-Journey/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/raviraj785/LeetCode-Journey/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
