@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/raviraj785/LeetCode-Journey/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0225-implement-stack-using-queues](https://github.com/raviraj785/LeetCode-Journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/raviraj785/LeetCode-Journey/tree/master/0232-implement-queue-using-stacks) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/raviraj785/LeetCode-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1603-design-parking-system](https://github.com/raviraj785/LeetCode-Journey/tree/master/1603-design-parking-system) |
 ## Simulation
 |  |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/raviraj785/LeetCode-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/raviraj785/LeetCode-Journey/tree/master/1046-last-stone-weight) |
 ## Monotonic Queue
 |  |
@@ -344,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/raviraj785/LeetCode-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0938-range-sum-of-bst](https://github.com/raviraj785/LeetCode-Journey/tree/master/0938-range-sum-of-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Tree
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/raviraj785/LeetCode-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0938-range-sum-of-bst](https://github.com/raviraj785/LeetCode-Journey/tree/master/0938-range-sum-of-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Lifting
@@ -397,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/raviraj785/LeetCode-Journey/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/raviraj785/LeetCode-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0938-range-sum-of-bst](https://github.com/raviraj785/LeetCode-Journey/tree/master/0938-range-sum-of-bst) |
 | [1382-balance-a-binary-search-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/1382-balance-a-binary-search-tree) |
 ## Trie
@@ -430,4 +435,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/raviraj785/LeetCode-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
