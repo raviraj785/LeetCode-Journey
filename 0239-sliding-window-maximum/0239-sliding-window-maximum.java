@@ -1,28 +1,39 @@
 class Solution {
-    public int[] maxSlidingWindow(int[] nums, int k) {
-        int n = nums.length;
-        // n-(k-1) = n-k+1;
-        int [] ans = new int[n-k+1];
-        int z = 0;
-        Stack<Integer> st = new Stack<>();
-        int nge [] = new int [n];
-        st.push(n-1);
-        nge[n-1] =n;
-        for(int i = n-2 ;i >= 0 ; i--){
-            while(st.size() > 0 && nums[i] >nums[st.peek()]) st.pop();
-            if(st.size() == 0 ) nge[i] = n;
-            else nge[i] = st.peek();
-            st.push(i);
-        }int j = 0;
-        for(int i = 0 ;i < n -k+1 ;i++){
-           if(j >= i+ k) j = i ;
-            int max = nums[j];
-            while(j < i+k){
-                max = nums[j];
-                j = nge[j];
-            }
-            ans[z++] = max;
+    static class Pair implements Comparable<Pair> {
+        int val;
+        int idx;
+
+        public Pair(int val, int idx) {
+            this.val = val;
+            this.idx = idx;
         }
-        return ans;
+        @Override
+        public int compareTo(Pair p2) {
+            return Integer.compare(p2.val, this.val);
+        }
+    }
+    public int[] maxSlidingWindow(int[] nums, int k) {
+        int res[] = new int[nums.length - k + 1];
+        PriorityQueue<Pair> pq = new PriorityQueue<>();
+        // First Window
+        for (int i = 0; i < k; i++) {
+            pq.add(new Pair(nums[i], i));
+        }
+
+        res[0] = pq.peek().val;
+
+        // Remaining Windows
+        for (int i = k; i < nums.length; i++) {
+
+            while (!pq.isEmpty() && pq.peek().idx <= i - k) {
+                pq.remove();
+            }
+
+            pq.add(new Pair(nums[i], i));
+
+            res[i - k + 1] = pq.peek().val;
+        }
+
+        return res;
     }
 }
