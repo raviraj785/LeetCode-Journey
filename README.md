@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/raviraj785/LeetCode-Journey/tree/master/1552-magnetic-force-between-two-balls) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1696-jump-game-vi](https://github.com/raviraj785/LeetCode-Journey/tree/master/1696-jump-game-vi) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/raviraj785/LeetCode-Journey/tree/master/2416-sum-of-prefix-scores-of-strings) |
 | [2596-check-knight-tour-configuration](https://github.com/raviraj785/LeetCode-Journey/tree/master/2596-check-knight-tour-configuration) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/raviraj785/LeetCode-Journey/tree/master/3042-count-prefix-and-suffix-pairs-i) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0410-split-array-largest-sum) |
 | [0877-stone-game](https://github.com/raviraj785/LeetCode-Journey/tree/master/0877-stone-game) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/raviraj785/LeetCode-Journey/tree/master/1235-maximum-profit-in-job-scheduling) |
+| [1696-jump-game-vi](https://github.com/raviraj785/LeetCode-Journey/tree/master/1696-jump-game-vi) |
 ## Game Theory
 |  |
 | ------- |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/raviraj785/LeetCode-Journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/raviraj785/LeetCode-Journey/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
+| [1696-jump-game-vi](https://github.com/raviraj785/LeetCode-Journey/tree/master/1696-jump-game-vi) |
 ## Sliding Window
 |  |
 | ------- |
@@ -315,12 +318,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/raviraj785/LeetCode-Journey/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/raviraj785/LeetCode-Journey/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1696-jump-game-vi](https://github.com/raviraj785/LeetCode-Journey/tree/master/1696-jump-game-vi) |
 | [1845-seat-reservation-manager](https://github.com/raviraj785/LeetCode-Journey/tree/master/1845-seat-reservation-manager) |
 | [2336-smallest-number-in-infinite-set](https://github.com/raviraj785/LeetCode-Journey/tree/master/2336-smallest-number-in-infinite-set) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
+| [1696-jump-game-vi](https://github.com/raviraj785/LeetCode-Journey/tree/master/1696-jump-game-vi) |
 ## Algorithm X
 |  |
 | ------- |
