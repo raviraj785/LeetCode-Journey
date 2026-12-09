@@ -9,48 +9,47 @@ class Solution {
         }
     }
 
-    public boolean validPath(int n, int[][] edges, 
-                             int source, int destination) {
-
-        ArrayList<Edge>[] graph = new ArrayList[n];
-
-        for (int i = 0; i < n; i++) {
+    static void createGraph(ArrayList<Edge>[] graph, int[][] edges) {
+        for (int i = 0; i < graph.length; i++) {
             graph[i] = new ArrayList<>();
         }
 
-        // Create Undirected Graph
         for (int i = 0; i < edges.length; i++) {
-            int s = edges[i][0];
-            int d = edges[i][1];
+            int src = edges[i][0];
+            int dest = edges[i][1];
 
-            graph[s].add(new Edge(s, d));
-            graph[d].add(new Edge(d, s));
+            graph[src].add(new Edge(src, dest));
+            graph[dest].add(new Edge(dest, src));
         }
-
-        boolean[] vis = new boolean[n];
-
-        return dfs(graph, source, destination, vis);
     }
 
-    static boolean dfs(ArrayList<Edge>[] graph, 
-                       int curr, int dest, boolean[] vis) {
-
-        if (curr == dest) {
+    public static boolean hasPath(ArrayList<Edge>[] graph,
+                                  int src, int dest, boolean vis[]) {
+        // Base Case
+        if (src == dest) {
             return true;
         }
 
-        vis[curr] = true;
+        vis[src] = true;
 
-        for (int i = 0; i < graph[curr].size(); i++) {
-            Edge e = graph[curr].get(i);
+        for (int i = 0; i < graph[src].size(); i++) {
+            Edge e = graph[src].get(i);
 
-            if (!vis[e.dest]) {
-                if (dfs(graph, e.dest, dest, vis)) {
-                    return true;
-                }
+            if (!vis[e.dest] && hasPath(graph, e.dest, dest, vis)) {
+                return true;
             }
         }
 
         return false;
+    }
+
+    public boolean validPath(int n, int[][] edges,
+                             int source, int destination) {
+
+        ArrayList<Edge>[] graph = new ArrayList[n];
+
+        createGraph(graph, edges);
+
+        return hasPath(graph, source, destination, new boolean[n]);
     }
 }
