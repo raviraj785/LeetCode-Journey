@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/raviraj785/LeetCode-Journey/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0437-path-sum-iii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0437-path-sum-iii) |
+| [0547-number-of-provinces](https://github.com/raviraj785/LeetCode-Journey/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/raviraj785/LeetCode-Journey/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/raviraj785/LeetCode-Journey/tree/master/0938-range-sum-of-bst) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0226-invert-binary-tree) |
+| [0547-number-of-provinces](https://github.com/raviraj785/LeetCode-Journey/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/raviraj785/LeetCode-Journey/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raviraj785/LeetCode-Journey/tree/master/1971-find-if-path-exists-in-graph) |
@@ -511,9 +513,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/raviraj785/LeetCode-Journey/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raviraj785/LeetCode-Journey/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/raviraj785/LeetCode-Journey/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raviraj785/LeetCode-Journey/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
