@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/raviraj785/LeetCode-Journey/tree/master/0162-find-peak-element) |
 | [0179-largest-number](https://github.com/raviraj785/LeetCode-Journey/tree/master/0179-largest-number) |
+| [0200-number-of-islands](https://github.com/raviraj785/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/raviraj785/LeetCode-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/raviraj785/LeetCode-Journey/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/raviraj785/LeetCode-Journey/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/raviraj785/LeetCode-Journey/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/raviraj785/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0212-word-search-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0240-search-a-2d-matrix-ii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/raviraj785/LeetCode-Journey/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/raviraj785/LeetCode-Journey/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/raviraj785/LeetCode-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/raviraj785/LeetCode-Journey/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/raviraj785/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/raviraj785/LeetCode-Journey/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0226-invert-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -346,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/raviraj785/LeetCode-Journey/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/raviraj785/LeetCode-Journey/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/raviraj785/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/raviraj785/LeetCode-Journey/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/raviraj785/LeetCode-Journey/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/raviraj785/LeetCode-Journey/tree/master/0617-merge-two-binary-trees) |
@@ -515,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/raviraj785/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/raviraj785/LeetCode-Journey/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/raviraj785/LeetCode-Journey/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
